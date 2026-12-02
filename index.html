@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#123f32">
+<title>خير الوادي | بوابتك للزراعة والاستثمار</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f3f6f1;
+  color: #123f32;
+  text-align: center;
+  line-height: 1.9;
+}
+header {
+  background: linear-gradient(135deg,#123f32,#246b45);
+  color: white;
+  padding: 45px 20px;
+}
+.logo {
+  font-size: 65px;
+}
+h1 {
+  margin: 5px;
+  font-size: 38px;
+}
+.subtitle {
+  color: #dfbd79;
+}
+main {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 15px;
+}
+.card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 22px;
+  box-shadow: 0 5px 25px #0000000d;
+  margin-bottom: 20px;
+}
+.symbol {
+  font-size: 48px;
+}
+h2 {
+  font-size: 23px;
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+}
+.service {
+  background: #edf4ee;
+  padding: 18px 8px;
+  border-radius: 14px;
+}
+footer {
+  color: #65756a;
+  padding: 25px;
+  font-size: 13px;
+}
+</style>
+<script>
+(function () {
+  const q = new URLSearchParams(location.search);
+  const h = new URLSearchParams(location.hash.slice(1));
+  const error = q.has('error') || h.has('error')
+    || q.has('error_code') || h.has('error_code');
+  history.replaceState(null, '', location.pathname);
+  document.addEventListener('DOMContentLoaded', function () {
+    if (error) {
+      document.getElementById('heading').textContent =
+        'تعذر تأكيد الحساب';
+      document.getElementById('message').textContent =
+        'قد يكون الرابط منتهي الصلاحية. ارجع إلى التطبيق وحاول مرة أخرى.';
+    }
+  });
+})();
+</script>
+</head>
+<body>
+<header>
+  <div class="logo">🌱</div>
+  <h1>خير الوادي</h1>
+  <div class="subtitle">بوابتك للزراعة والاستثمار</div>
+  <p>من أرضك لكل مصر</p>
+</header>
+
+<main>
+  <section class="card">
+    <div class="symbol">✉️</div>
+    <h2 id="heading">مرحباً بك في خير الوادي</h2>
+    <p id="message">
+      إذا كنت قد أكدت بريدك الإلكتروني،
+      يمكنك الآن العودة إلى تطبيق خير الوادي
+      ومحاولة تسجيل الدخول باستخدام حسابك.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>خدمات خير الوادي</h2>
+    <div class="services">
+      <div class="service">🌴 الأراضي الزراعية</div>
+      <div class="service">🤝 فرص الاستثمار</div>
+      <div class="service">🌾 المحاصيل الزراعية</div>
+      <div class="service">🚜 المعدات الزراعية</div>
+      <div class="service">👷 العمالة الزراعية</div>
+      <div class="service">🚚 النقل والتخزين</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>تحميل التطبيق</h2>
+    <p>قريباً يتوفر رابط التحميل الرسمي بعد انتهاء الاختبارات.</p>
+  </section>
+</main>
+
+<footer>
+  جميع الحقوق محفوظة © 2026 خير الوادي
+  <br>
+  الوادي الجديد – جمهورية مصر العربية
+</footer>
+</body>
+</html>
